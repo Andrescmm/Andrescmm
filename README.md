@@ -25,19 +25,15 @@
 
 ## 🧑‍💻 About Me
 
-```python
-class Andres:
-    location   = "Arequipa, Peru 🇵🇪"
-    role       = "Software Engineer @ ZIENideas (Málaga, Spain)"
-    experience = "4+ years"
-    specialty  = ["Odoo ERP v12–v18", "REST APIs", "Multi-tenant infra"]
-    education  = "B.S. Computer Science — Universidad Católica San Pablo"
-    certs      = ["Odoo Project Leader", "AWS Academy Cloud Architecting"]
-    languages  = {"Spanish": "native", "English": "C1"}
-    currently  = "Bringing AI into business workflows with Claude API + MCP"
-```
+I'm a **Full-Stack Developer** from **Arequipa, Peru 🇵🇪** with 4+ years turning real business operations (accounting, inventory, CRM, field service and manufacturing) into clean, automated software. I work directly with leadership and end users, from gathering requirements all the way to production.
 
-I turn real business operations — accounting, inventory, CRM, field service, manufacturing — into clean, automated software. I work directly with leadership and end users, from requirements to production.
+- 🏢 **Software Engineer at ZIENideas** (Málaga, Spain), running a multi-tenant Odoo platform
+- 🧱 Specialized in **Odoo ERP (v12 → v18)**: custom modules, integrations, migrations and infrastructure
+- 📱 Shipping **iOS & macOS apps** with SwiftUI, including one live on the App Store
+- 🤖 Bringing **AI into business workflows** with the Claude API and MCP
+- 🎓 B.S. in Computer Science, **Universidad Católica San Pablo**
+- 🏅 **Odoo Project Leader** · **AWS Academy Cloud Architecting**
+- 🌎 Spanish (native) · English (C1)
 
 ---
 
@@ -57,7 +53,7 @@ I turn real business operations — accounting, inventory, CRM, field service, m
 <summary><b>🇺🇸 Software Engineer — Cresta Staffing (client: Chester Plumbing, NYC)</b> · <i>May 2024 – Oct 2025</i></summary>
 <br>
 
-- Designed and built a full **Odoo 17 Enterprise ERP** replacing a legacy system — **3 custom modules, 1,100+ commits**
+- Designed and built a full **Odoo 17 Enterprise ERP** replacing a legacy system: **3 custom modules, 1,100+ commits**
 - Unified CRM, Projects, Planning, Field Service, Timesheets, Inventory and Purchasing from bid to job close-out
 - **Change-order module** with state lifecycle, email notifications and QWeb/XlsxWriter reports
 - **Token-authenticated REST APIs** connecting Odoo to a React desktop app for crew time tracking with photo evidence
@@ -81,7 +77,7 @@ I turn real business operations — accounting, inventory, CRM, field service, m
 |:--|:--|:--|
 | 🧘 **Monk Mode – Mindset** | Habit app **live on the App Store** for iPhone, Mac & Vision Pro | Swift · SwiftUI · WidgetKit |
 | 📊 **AI Usage Monitor** | macOS menu bar app showing live Claude & Codex usage limits | SwiftUI · OAuth |
-| 🏥 **Odoo Medical Appointments** | Patient records & medical history — 1,000+ records in production | Odoo · Nginx · DigitalOcean · S3 |
+| 🏥 **Odoo Medical Appointments** | Patient records & medical history: 1,000+ records in production | Odoo · Nginx · DigitalOcean · S3 |
 | 🧾 **OCR Invoice SaaS** *(WIP)* | AI invoice processing for LATAM SMBs, synced to Odoo & Alegra | Python · FastAPI · LLMs |
 | 💊 **FarmaGest** *(WIP)* | Pharmacy management SaaS for Peru, Colombia & Ecuador | Odoo · React |
 
@@ -118,17 +114,6 @@ I turn real business operations — accounting, inventory, CRM, field service, m
 
 <p align="center">
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Andrescmm&bg_color=0d1117&color=00A09D&line=9B5C8F&point=ffffff&area=true&hide_border=true" />
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Andrescmm/Andrescmm/output/github-snake-dark.svg" />
-    <img alt="snake" src="https://raw.githubusercontent.com/Andrescmm/Andrescmm/output/github-snake.svg" />
-  </picture>
 </p>
 
 <!-- ===== FOOTER ===== -->
