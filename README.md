@@ -1,6 +1,6 @@
 <!-- ===== HEADER ===== -->
 <p align="center">
- <img src="https://capsule-render.vercel.app/api?type=rect&color=0:714B67,100:00A09D&height=180&text=Andres%20Cusirramos&fontSize=56&fontColor=ffffff&animation=twinkling&desc=Full-Stack%20Developer%20%E2%80%A2%20Odoo%20Specialist&descAlignY=75&descSize=18" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:714B67,50:9B5C8F,100:00A09D&height=260&section=header&text=Andres%20Cusirramos&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Full-Stack%20Developer%20%E2%80%A2%20Odoo%20Specialist%20%E2%80%A2%20AI%20Builder&descAlignY=62&descSize=18&stroke=ffffff&strokeWidth=1" />
 </p>
 
 <p align="center">
