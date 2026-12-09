@@ -1,6 +1,6 @@
 <!-- ===== HEADER ===== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:714B67,50:9B5C8F,100:00A09D&height=220&section=header&text=Andres%20Cusirramos&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Odoo%20Specialist%20%E2%80%A2%20AI%20Builder&descAlignY=58&descSize=18" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:714B67,50:9B5C8F,100:00A09D&height=260&section=header&text=Andres%20Cusirramos&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Full-Stack%20Developer%20%E2%80%A2%20Odoo%20Specialist%20%E2%80%A2%20AI%20Builder&descAlignY=62&descSize=18&stroke=ffffff&strokeWidth=1" />
 </p>
 
 <p align="center">
@@ -97,23 +97,6 @@ I'm a **Full-Stack Developer** from **Arequipa, Peru 🇵🇪** with 4+ years tu
   <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white" />
   <img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
   <img src="https://img.shields.io/badge/Claude_API_+_MCP-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-</p>
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Andrescmm&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00A09D&icon_color=9B5C8F&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Andrescmm&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00A09D" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Andrescmm&theme=tokyonight&hide_border=true&background=0d1117&ring=9B5C8F&fire=00A09D&currStreakLabel=00A09D" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Andrescmm&bg_color=0d1117&color=00A09D&line=9B5C8F&point=ffffff&area=true&hide_border=true" />
 </p>
 
 <!-- ===== FOOTER ===== -->
